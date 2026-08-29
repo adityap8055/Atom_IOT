@@ -1,0 +1,9 @@
+public static void EvenorOdd(int num){
+if (num<0){ System.out.println("Enter positive number.");} break;
+if (num%2==0){System.out.println("It is even.");}
+else{System.out.println("It is odd.");}
+}
+public static void man(String[] args){
+
+EvenorOdd();
+}

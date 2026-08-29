@@ -1,0 +1,8 @@
+class FoodItem{
+string name;
+int Id;
+double price;
+int qty;
+
+// orderItem,bill,
+
